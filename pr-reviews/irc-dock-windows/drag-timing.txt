@@ -1,0 +1,7 @@
+running 1 test
+BOX_DRAG,dragged=true,moves=70,median_ms=7.81,p95_ms=9.12
+BOX_INK,dragged=true,moves=70,median_ms=4.97,p95_ms=5.83
+BOX_DRAG,dragged=false,moves=70,median_ms=22.51,p95_ms=29.53
+BOX_INK,dragged=false,moves=70,median_ms=55.28,p95_ms=70.25
+test app::xtb::ts::orbital_diagram::localized::tests::manual_irc_box_drag_with_a_real_orbital ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3967 filtered out; finished in 8.77s
