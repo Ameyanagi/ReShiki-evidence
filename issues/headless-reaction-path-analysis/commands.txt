@@ -1,0 +1,20 @@
+# ReShiki 0.17.1-nightly.20261205.47468012015.1 on macOS arm64
+$ reshiki --cli ts --method gfn2 --reactant reactant.xyz --form 1-6 --break 1-2 --charge -1 --out-dir gfn2   # OK, 1.5 s
+$ reshiki --cli ts --refine gxtb --from gfn2 --charge -1 --out-dir gxtb
+Transition state · g-xTB · axtb 0.2.0/648ca6fe0beea6d3c429a8f6b17f9da85d98692e · charge -1 · uhf 0
+Reactant      -3074.18899909 Eh
+Product       -3074.20216570 Eh
+TS            -3074.17634680 Eh
+Barrier       forward 7.94 kcal/mol · reverse 16.20 kcal/mol
+Imaginary     1 · -410.6 cm-1 (worker check: 1 · -410.6 cm-1)
+IRC           connects reactant and product
+Path          R / TS / P profile · saddle in 3 steps
+Work          604 gradients · 3 Hessians · 2.4 s
+
+# Gaps (no such options/tools):
+$ reshiki --cli ts --alpb water ...
+reshiki: unknown option `--alpb`
+$ reshiki --cli convert --smiles CCBr --to xyz
+reshiki: unsupported output format `xyz`; supported: svg, pdf, png, cdxml, cdx, mol, rxn, smiles, rsmi, inchi
+$ reshiki --cli tools  (tool names)
+info document_new document_list document_close import inspect analyze predict_nmr render export file_open file_save compose apply label_atoms convert name schema export_input read_output calculate
