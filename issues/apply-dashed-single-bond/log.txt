@@ -1,0 +1,2 @@
+apply set style=dashed on a single bond: apply: {"error":{"code":"invalid_arguments","message":"Unsupported bond appearance for this order","param":"set.style","retryable":false},"versions":{"app":"0.17.1-nightly.20261205.47468012015.1","document":49,"engine_protocol":1,"operation_api":2}}
+import of order 1 display dashed: import: {"error":{"code":"failed","message":"Could not open document: Unsupported bond appearance for this order","retryable":false},"versions":{"app":"0.17.1-nightly.20261205.47468012015.1","document":49,"engine_protocol":1,"operation_api":2}}

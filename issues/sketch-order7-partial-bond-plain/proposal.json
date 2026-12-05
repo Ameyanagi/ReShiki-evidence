@@ -1,0 +1,79 @@
+{
+ "explanation": "",
+ "replace_ids": [],
+ "molecules": [],
+ "reactions": [],
+ "sketch": {
+  "atoms": [
+   {
+    "element": "C",
+    "x": 0,
+    "y": 0,
+    "charge": 0,
+    "hydrogens": 0,
+    "isotope": 0,
+    "variable": null,
+    "color": null
+   },
+   {
+    "element": "C",
+    "x": 1,
+    "y": 0,
+    "charge": 0,
+    "hydrogens": 0,
+    "isotope": 0,
+    "variable": null,
+    "color": null
+   },
+   {
+    "element": "C",
+    "x": 3,
+    "y": 0,
+    "charge": 0,
+    "hydrogens": 0,
+    "isotope": 0,
+    "variable": null,
+    "color": null
+   },
+   {
+    "element": "C",
+    "x": 4,
+    "y": 0,
+    "charge": 0,
+    "hydrogens": 0,
+    "isotope": 0,
+    "variable": null,
+    "color": null
+   }
+  ],
+  "bonds": [
+   {
+    "a": 0,
+    "b": 1,
+    "order": 7,
+    "display": "plain",
+    "ring_arc": false
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "order": 2,
+    "display": "plain",
+    "ring_arc": false
+   }
+  ],
+  "arrows": [],
+  "captions": [],
+  "abbreviations": [],
+  "centroids": [],
+  "ligands": [],
+  "shapes": [],
+  "tilts": []
+ },
+ "composition": {
+  "arrangement": "rows",
+  "columns": 1,
+  "width_pt": 540,
+  "preserve_details": true
+ }
+}

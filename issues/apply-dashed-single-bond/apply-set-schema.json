@@ -1,0 +1,94 @@
+{
+ "note": "apply input schema, $defs.set_target (bond variant), from MCP tools/list on 0.17.1-nightly.20261205.47468012015.1",
+ "set_target_bond": {
+  "additionalProperties": false,
+  "properties": {
+   "a": {
+    "pattern": "^[1-9][0-9]{0,19}$",
+    "type": "string"
+   },
+   "b": {
+    "pattern": "^[1-9][0-9]{0,19}$",
+    "type": "string"
+   },
+   "kind": {
+    "const": "bond"
+   },
+   "order": {
+    "maximum": 3,
+    "minimum": 1,
+    "type": [
+     "integer",
+     "null"
+    ]
+   },
+   "stereo": {
+    "anyOf": [
+     {
+      "type": "null"
+     },
+     {
+      "additionalProperties": false,
+      "properties": {
+       "atoms": {
+        "items": {
+         "pattern": "^[1-9][0-9]{0,19}$",
+         "type": "string"
+        },
+        "maxItems": 2,
+        "minItems": 2,
+        "type": [
+         "array",
+         "null"
+        ]
+       },
+       "value": {
+        "enum": [
+         "e",
+         "z",
+         "cis",
+         "trans",
+         "any",
+         "none"
+        ]
+       }
+      },
+      "required": [
+       "value",
+       "atoms"
+      ],
+      "type": "object"
+     }
+    ]
+   },
+   "style": {
+    "anyOf": [
+     {
+      "type": "null"
+     },
+     {
+      "enum": [
+       "plain",
+       "wedge",
+       "hash",
+       "wavy",
+       "bold",
+       "hashed",
+       "hollow_wedge",
+       "dashed"
+      ]
+     }
+    ]
+   }
+  },
+  "required": [
+   "kind",
+   "a",
+   "b",
+   "order",
+   "style",
+   "stereo"
+  ],
+  "type": "object"
+ }
+}

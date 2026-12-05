@@ -1,0 +1,52 @@
+{
+ "note": "proposal.sketch.bonds, from reshiki --cli schema proposal on 0.17.1-nightly.20261205.47468012015.1",
+ "bonds": {
+  "items": {
+   "additionalProperties": false,
+   "properties": {
+    "a": {
+     "description": "Zero-based index in atoms",
+     "minimum": 0,
+     "type": "integer"
+    },
+    "b": {
+     "minimum": 0,
+     "type": "integer"
+    },
+    "display": {
+     "description": "Match the source: hash is a tapered hashed wedge; hashed has uniform width. Orders 1 supports plain/bold/wedge/hash/hashed/wavy; order 2 plain/bold/dashed/wavy; orders 5 and 7 plain/dashed; other orders plain.",
+     "enum": [
+      "plain",
+      "bold",
+      "wedge",
+      "hash",
+      "hashed",
+      "dashed",
+      "wavy"
+     ],
+     "type": "string"
+    },
+    "order": {
+     "description": "1 single, 2 double, 3 triple, 4 aromatic, 5 dative (a donor to b acceptor), 6 quadruple, 7 partial",
+     "maximum": 7,
+     "minimum": 1,
+     "type": "integer"
+    },
+    "ring_arc": {
+     "description": "Replace the inner line along this ring edge by an inner curve; use on consecutive edges for the partial N-C-N delocalization convention. Does not change bond order.",
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "a",
+    "b",
+    "order",
+    "display",
+    "ring_arc"
+   ],
+   "type": "object"
+  },
+  "maxItems": 600,
+  "type": "array"
+ }
+}
