@@ -1,0 +1,39 @@
+$ reshiki --cli ts --method gfn2 --reactant sn2-reactant.xyz --form 1-6 --break 1-2 --charge -1 --out-dir sn2-ts
+Building the product endpoint
+Preparing endpoints
+Interpolating the path
+Running climbing-image NEB
+NEB 10: max force 0.0166 Eh/bohr, climbing image 7
+NEB 20: max force 0.0165 Eh/bohr, climbing image 7
+NEB 30: max force 0.0156 Eh/bohr, climbing image 7
+NEB 40: max force 0.0083 Eh/bohr, climbing image 7
+Refining the saddle
+Analyzing TS frequencies
+Tracing both IRC branches
+Transition state · GFN2-xTB · axtb 0.2.0/648ca6fe0beea6d3c429a8f6b17f9da85d98692e · charge -1 · uhf 0
+Reactant      -12.55358059 Eh
+Product       -12.55787172 Eh
+TS            -12.54336078 Eh
+Barrier       forward 6.41 kcal/mol · reverse 9.11 kcal/mol
+Imaginary     1 · -352.5 cm-1 (worker check: 1 · -352.5 cm-1)
+IRC           connects reactant and product
+Path          15 images · NEB converged in 42 iterations · saddle in 1 steps
+Work          1,079 gradients · 3 Hessians · 50.1 s
+
+$ reshiki --cli path-orbitals --from sn2-ts --json sn2-orbitals.json --svg sn2-orbitals.svg
+Computing orbitals at 30 path frames
+Path orbitals · 30 frames · TS‡ at frame 13 · energy view
+Symmetry      No mirror plane between the reacting atoms
+Tracks        1. Br2 · empty · moves 5.4 eV · 100% on reacting atoms
+              2. Br2 · empty · moves 5.4 eV · 100% on reacting atoms
+              3. Cl6 · empty · moves 5.0 eV · 100% on reacting atoms
+              4. Cl6 · empty · moves 5.0 eV · 100% on reacting atoms
+              5. Cl6 · empty · moves 4.9 eV · 100% on reacting atoms
+Crossings     Order swap · Cl6 → σ* C1–H4 ↔ Cl6 · ΔE 0.00 eV
+              Order swap · Cl6 → σ* C1–H4 ↔ Cl6 · ΔE 0.00 eV
+              Order swap · n Cl6 → n Br2 ↔ n Cl6 · ΔE 0.01 eV
+              Order swap · n Cl6 → n Br2 ↔ n Cl6 · ΔE 0.01 eV
+              Order swap · σ* C1–H4 ↔ σ* C1–Br2 → Br2 · ΔE 0.18 eV
+              and 45 more; --json lists them all
+Localized     1. σ C1–Br2 → n Br2 · 0.75 e
+              2. n Cl6 → σ C1–Cl6 · 0.73 e
