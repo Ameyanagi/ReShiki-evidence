@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>@ameyanagi/reshiki 0.17.1 as an inline figure</title>
+<link rel="icon" href="data:,">
+<body style="max-width:820px;margin:1rem auto;font:1rem system-ui">
+<p>A textbook figure slot, 786 × 260 px. <span id="status">Loading…</span></p>
+<div id="figure" style="width:786px;height:260px;border:1px solid #999"></div>
+<script type="module">
+  import { mount } from "./src/editor.js";
+  const status = document.getElementById("status");
+  try {
+    const data = await (await fetch("scheme.rsk")).text();
+    // MountOptions has no readOnly, toolbar, theme or fit option to pass here.
+    const editor = await mount(document.getElementById("figure"), { data, format: "rsk", cjkFont: false });
+    status.textContent = "Mounted; methods: " + Object.keys(editor).join(", ");
+  } catch (error) { status.textContent = "Error: " + error.message; }
+</script>
