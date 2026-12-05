@@ -1,0 +1,16 @@
+$ reshiki --cli path-orbitals --from gfn2-water --diagram energy --json gfn2-water-orbitals.json
+Path orbitals · 30 frames · TS‡ at frame 14 · energy view
+Tracks        1. σ* C1–Br2 → Br2 · empty · moves 7.4 eV · 89% on reacting atoms
+              2. Br2 · empty · moves 3.3 eV · 99% on reacting atoms
+              3. Br2 · empty · moves 3.3 eV · 99% on reacting atoms
+              4. Br2 · empty · moves 2.9 eV · 100% on reacting atoms
+              5. Br2 · empty · moves 2.9 eV · 100% on reacting atoms
+Crossings     Possible avoided crossing · σ* C1–H5 → σ* C1–H3 ↔ σ* C1–H4 → σ* C1–H5 · ΔE 0.00 eV
+              Possible avoided crossing · Br2 ↔ Br2 · ΔE 0.00 eV
+              Possible avoided crossing · Cl6 → C1 ↔ Cl6 · ΔE 0.00 eV
+              Possible avoided crossing · Cl6 → C1 ↔ Cl6 · ΔE 0.00 eV
+              Possible avoided crossing · σ* C1–H5 → σ* C1–H3 ↔ σ* C1–H4 → σ* C1–H5 · ΔE 0.01 eV
+              and 41 more; --json lists them all
+Localized     1. σ C1–Br2 → n Br2 · 0.81 e
+              2. n Cl6 → σ C1–Cl6 · 0.78 e
+exit 0

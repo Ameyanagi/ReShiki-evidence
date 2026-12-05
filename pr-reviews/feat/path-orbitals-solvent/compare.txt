@@ -1,0 +1,3 @@
+water (this branch)      TS frame: HOMO  -10.173 eV  LUMO  -6.769 eV  gap 3.405 eV
+gas phase (#1615 head)   TS frame: HOMO   -5.858 eV  LUMO  -2.587 eV  gap 3.270 eV
+HOMO shift water - gas over 30 frames: -5.769 to -4.274 eV
