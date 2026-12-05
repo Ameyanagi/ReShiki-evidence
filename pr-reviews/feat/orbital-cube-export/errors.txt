@@ -1,0 +1,15 @@
+$ reshiki --cli calc --task orbitals --cube cubes water.xyz
+  reshiki: error: cubes/homo.cube already exists
+  (exit 1)
+$ reshiki --cli calc --task orbitals --cube c2 --orbitals LUMO+9 water.xyz
+  reshiki: error: --orbitals: LUMO+9 is not one of the 6 orbitals
+  (exit 1)
+$ reshiki --cli calc --cube c3 water.xyz
+  reshiki: --cube needs --task orbitals
+  (exit 2)
+$ reshiki --cli calc --task orbitals --cube c4 --spacing 2 water.xyz
+  reshiki: --spacing must be from 0.05 to 1 bohr
+  (exit 2)
+$ reshiki --cli calc --task orbitals --orbitals HOMO water.xyz
+  reshiki: --orbitals and --spacing need --cube DIR
+  (exit 2)

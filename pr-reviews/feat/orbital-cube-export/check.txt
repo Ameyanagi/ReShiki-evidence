@@ -1,0 +1,5 @@
+homo-1  integral psi^2 dV = 1.0001
+homo    integral psi^2 dV = 1.0000
+lumo    integral psi^2 dV = 0.9999
+<homo|lumo> = +0.0002
+<homo-1|homo> = -0.0001
