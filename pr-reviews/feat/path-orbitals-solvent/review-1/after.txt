@@ -1,0 +1,12 @@
+$ reshiki --cli path-orbitals --from gfn2-water --diagram wh --light --json wh.json --svg wh.svg
+exit 0
+reshiki: this path has no wh view; showing the energy view
+reshiki: --light applies only to the wh view; showing the energy view as computed
+Path orbitals · 30 frames · TS‡ at frame 14 · energy view
+Symmetry      No mirror plane between the reacting atoms
+json view energy light False symmetry unavailable
+$ reshiki --cli path-orbitals --from gfn2-water --json result --svg RESULT
+exit 1 after 0 s
+reshiki: error: --json and --svg both name RESULT
+ls: RESULT: No such file or directory
+ls: result: No such file or directory

@@ -1,0 +1,4 @@
+$ reshiki --cli calc --task orbitals --cube minus --orbitals HOMO−1,LUMO water.xyz   (U+2212 minus)
+exit 1
+reshiki: error: --orbitals: HOMO−1 is not one of the 6 orbitals
+ls: minus-before: No such file or directory

@@ -1,0 +1,15 @@
+$ reshiki --cli calc --task orbitals --cube minus --orbitals HOMO−1,LUMO water.xyz   (U+2212 minus)
+exit 0
+reshiki: writing cube files in minus-after, about 3.4 MB
+homo-1.cube
+lumo.cube
+[('minus-after/homo-1.cube', 'HOMO−1'), ('minus-after/lumo.cube', 'LUMO')]
+
+$ reshiki --cli calc --task orbitals --cube early --orbitals HOMO,LUMO water.xyz   (early/lumo.cube already exists)
+exit 1 in 0.08 s (no worker started)
+reshiki: error: early/lumo.cube already exists
+lumo.cube
+
+$ reshiki --cli calc --task orbitals --cube early --orbitals HOMO+1 water.xyz
+exit 2
+reshiki: --orbitals must be a comma-separated list such as HOMO,LUMO+1,7

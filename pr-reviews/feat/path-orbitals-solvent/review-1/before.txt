@@ -1,0 +1,10 @@
+$ reshiki --cli path-orbitals --from gfn2-water --diagram wh --light --json wh.json --svg wh.svg
+exit 0
+Path orbitals · 30 frames · TS‡ at frame 14 · wh view
+Symmetry      No mirror plane between the reacting atoms
+json view wh light True symmetry unavailable
+$ reshiki --cli path-orbitals --from gfn2-water --json result --svg RESULT
+exit 1
+reshiki: error: RESULT exists already
+RESULT
+result
