@@ -1,0 +1,35 @@
+# 0.17.1-nightly.20261205.47468012015.1 macOS arm64
+
+$ reshiki --cli ts  --reactant reactant.xyz --form 5-4 --break 2-4 --break 1-3 --charge -1 --out-dir out
+Building the product endpoint
+Preparing endpoints
+Interpolating the path
+Running climbing-image NEB
+reshiki: error: SCF failure: SCF not converged in 500 iterations (last energy change -2.215e-8 Eh, residual 2.127e-3)
+real 4.29
+user 9.63
+sys 0.19
+exit: 1
+
+$ reshiki --cli ts --etemp 1000 ...
+reshiki: unknown option `--etemp`
+$ reshiki --cli ts --scf-retry 3000 ...
+reshiki: unknown option `--scf-retry`
+
+$ reshiki --cli ts --images 21 --reactant reactant.xyz --form 5-4 --break 2-4 --break 1-3 --charge -1 --out-dir out
+Interpolating the path
+Running climbing-image NEB
+reshiki: error: SCF failure: SCF not converged in 500 iterations (last energy change -1.124e-6 Eh, residual 1.356e-4)
+exit: 1
+
+$ reshiki --cli ts --method gxtb --reactant reactant.xyz --form 5-4 --break 2-4 --break 1-3 --charge -1 --out-dir out
+Interpolating the path
+Running climbing-image NEB
+reshiki: error: SCF failure: SCF not converged in 250 iterations (last energy change 5.781e-4 Eh, residual 2.883e-3)
+exit: 1
+
+$ reshiki --cli ts --keep-endpoints --reactant reactant.xyz --form 5-4 --break 2-4 --break 1-3 --charge -1 --out-dir out
+Interpolating the path
+Running climbing-image NEB
+reshiki: error: SCF failure: SCF not converged in 500 iterations (last energy change -5.356e-5 Eh, residual 3.455e-4)
+exit: 1
