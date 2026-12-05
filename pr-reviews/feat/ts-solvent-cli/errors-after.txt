@@ -1,0 +1,9 @@
+$ reshiki --cli ts --alpb octanol --reactant reactant.xyz --form 1-6 --break 1-2 --charge -1
+reshiki: --alpb must be one of water, methanol, DMSO, chloroform, toluene, acetone, acetonitrile, THF, hexane
+exit 2
+$ reshiki --cli ts --gbsa water --reactant reactant.xyz --form 1-6 --break 1-2 --charge -1
+reshiki: ts uses ALPB, as the app's calculation level does; use --alpb NAME instead of --gbsa
+exit 2
+$ reshiki --cli ts --refine gxtb --from gfn2-water --alpb methanol --charge -1 --out-dir x
+reshiki: error: --alpb disagrees with the verified source report, which ran in water
+exit 1

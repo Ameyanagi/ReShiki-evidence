@@ -1,0 +1,34 @@
+$ reshiki --cli ts --method gfn2 --alpb water --reactant reactant.xyz --form 1-6 --break 1-2 --charge -1 --out-dir gfn2-water
+exit 0
+Transition state · GFN2-xTB · water · axtb 0.2.0/648ca6fe0beea6d3c429a8f6b17f9da85d98692e · charge -1 · uhf 0
+Reactant      -12.65600689 Eh
+Product       -12.65896541 Eh
+TS            -12.62692245 Eh
+Barrier       forward 18.25 kcal/mol · reverse 20.11 kcal/mol
+Imaginary     1 · -566.5 cm-1 (worker check: 1 · -566.5 cm-1)
+IRC           connects reactant and product
+Path          15 images · NEB converged in 52 iterations · saddle in 1 steps
+Work          1,327 gradients · 3 Hessians · 73.0 s
+$ reshiki --cli ts --refine gxtb --from gfn2-water --charge -1 --out-dir gxtb-water
+exit 0
+Retained GFN2-xTB · forward 18.25 kcal/mol · reverse 20.11 kcal/mol · one imaginary mode in both checks · IRC connects reactant and product
+Transition state · g-xTB · water · axtb 0.2.0/648ca6fe0beea6d3c429a8f6b17f9da85d98692e · charge -1 · uhf 0
+Reactant      -3074.29637435 Eh
+Product       -3074.30789672 Eh
+TS            -3074.26050728 Eh
+Barrier       forward 22.51 kcal/mol · reverse 29.74 kcal/mol
+Imaginary     1 · -584.5 cm-1 (worker check: 1 · -584.5 cm-1)
+IRC           connects reactant and product
+Path          R / TS / P profile · saddle in 3 steps
+Work          775 gradients · 3 Hessians · 189.4 s
+$ reshiki --cli ts --method gfn2 --reactant reactant.xyz --form 1-6 --break 1-2 --charge -1 --out-dir gas
+exit 0
+Transition state · GFN2-xTB · axtb 0.2.0/648ca6fe0beea6d3c429a8f6b17f9da85d98692e · charge -1 · uhf 0
+Reactant      -12.55358059 Eh
+Product       -12.55787172 Eh
+TS            -12.54336078 Eh
+Barrier       forward 6.41 kcal/mol · reverse 9.11 kcal/mol
+Imaginary     1 · -352.5 cm-1 (worker check: 1 · -352.5 cm-1)
+IRC           connects reactant and product
+Path          15 images · NEB converged in 42 iterations · saddle in 1 steps
+Work          1,079 gradients · 3 Hessians · 111.7 s
