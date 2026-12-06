@@ -94,5 +94,63 @@
     "restToFull": 733
    }
   ]
+ },
+ "review-fixes": {
+  "head": "3bdcffce2",
+  "linux x64 (node)": [
+   {
+    "browser": "chromium",
+    "moves": 60,
+    "pictures": 61,
+    "frameP50": 14,
+    "frameP95": 16.5,
+    "restToFull": 543.4
+   },
+   {
+    "browser": "chromium --disable-gpu",
+    "moves": 60,
+    "pictures": 61,
+    "frameP50": 15.1,
+    "frameP95": 17.3,
+    "restToFull": 568.5
+   },
+   {
+    "browser": "firefox",
+    "moves": 60,
+    "pictures": 60,
+    "frameP50": 17,
+    "frameP95": 20,
+    "restToFull": 610
+   }
+  ],
+  "macos arm64 (node, machine load 25-33, timings not comparable)": [
+   {
+    "browser": "chromium",
+    "result": "all pass",
+    "frameP50": 17.4,
+    "frameP95": 22.2,
+    "restToFull": 688.7
+   },
+   {
+    "browser": "webkit",
+    "result": "all pass",
+    "frameP50": 20,
+    "frameP95": 24,
+    "restToFull": 641
+   }
+  ],
+  "new checks on the reviewed viewer ed8f61475 (linux x64 chromium, each check on a fresh page)": {
+   "drag": "pass",
+   "keys": "pass",
+   "focus": "pass",
+   "zoom": "pass",
+   "play": "pass",
+   "gestures": "FAIL holding still mid-drag is not the end of it",
+   "stale": "FAIL only the latest frame's picture lands",
+   "sources": "FAIL a .molden URL with a query reads as Molden",
+   "theme": "FAIL the page's accent shows in dark",
+   "reversed": "FAIL reactant 4 to product 0, then over: 4",
+   "reattach": "FAIL reattached with the new file"
+  }
  }
 }
