@@ -1,0 +1,254 @@
+{
+ "molden-orca-homo-dark-0": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-orca-homo-dark-1": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-orca-homo-dark-2": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-orca-homo-dark-3": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-orca-homo-dark-4": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-orca-homo-dark-5": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-orca-homo-light-0": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-orca-homo-light-1": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-orca-homo-light-2": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-orca-homo-light-3": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-orca-homo-light-4": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-orca-homo-light-5": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-pyscf-homo-dark-0": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-pyscf-homo-dark-1": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-pyscf-homo-dark-2": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-pyscf-homo-dark-3": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-pyscf-homo-dark-4": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-pyscf-homo-dark-5": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-pyscf-homo-light-0": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-pyscf-homo-light-1": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-pyscf-homo-light-2": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-pyscf-homo-light-3": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-pyscf-homo-light-4": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-pyscf-homo-light-5": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-xtb-homo-dark-0": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-xtb-homo-dark-1": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-xtb-homo-dark-2": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-xtb-homo-dark-3": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-xtb-homo-dark-4": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-xtb-homo-dark-5": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-xtb-homo-light-0": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-xtb-homo-light-1": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-xtb-homo-light-2": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-xtb-homo-light-3": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-xtb-homo-light-4": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "molden-xtb-homo-light-5": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ }
+}

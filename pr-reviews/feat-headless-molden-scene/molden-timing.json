@@ -1,0 +1,46 @@
+{
+ "molden-xtb-homo": {
+  "bytes": 20636,
+  "atoms": 10,
+  "warnings": [],
+  "open": 128.39999961853027,
+  "mesh": 1033.7000007629395,
+  "turning": {
+   "median": 16.300000190734863,
+   "p95": 18,
+   "min": 14.5,
+   "max": 18,
+   "n": 35
+  }
+ },
+ "molden-orca-homo": {
+  "bytes": 51156,
+  "atoms": 3,
+  "warnings": [],
+  "open": 4.299999237060547,
+  "mesh": 646.2000007629395,
+  "turning": {
+   "median": 16.699999809265137,
+   "p95": 17.5,
+   "min": 15.59999942779541,
+   "max": 17.600000381469727,
+   "n": 35
+  }
+ },
+ "molden-pyscf-homo": {
+  "bytes": 53227,
+  "atoms": 4,
+  "warnings": [
+   "Charge and spin are not recorded; assumed neutral and the lowest spin state"
+  ],
+  "open": 2.3000001907348633,
+  "mesh": 1306.6999998092651,
+  "turning": {
+   "median": 16.699999809265137,
+   "p95": 17.5,
+   "min": 15.699999809265137,
+   "max": 17.699999809265137,
+   "n": 35
+  }
+ }
+}
