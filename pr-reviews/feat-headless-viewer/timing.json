@@ -1,12 +1,68 @@
 {
-  "machine": "macOS arm64",
-  "script": "packages/headless/browser-tests/viewer.mjs",
-  "drag": "60 moves of 4 px about 60 a second on the Claisen path viewer; frame = time from a move to the picture that shows it (turning quality); restToFull = last move to the full picture (150 ms rest included)",
+ "machine": "macOS arm64",
+ "script": "packages/headless/browser-tests/viewer.mjs",
+ "drag": "60 moves of 4 px about 60 a second on the Claisen path viewer; frame = time from a move to the picture that shows it (turning quality); restToFull = last move to the full picture (150 ms rest included)",
+ "results": [
+  {
+   "browser": "chromium",
+   "moves": 61,
+   "pictures": 60,
+   "frameP50": 13.5,
+   "frameP95": 15.1,
+   "restToFull": 649
+  },
+  {
+   "browser": "chromium --disable-gpu",
+   "moves": 61,
+   "pictures": 60,
+   "frameP50": 13.9,
+   "frameP95": 15.7,
+   "restToFull": 664.6
+  },
+  {
+   "browser": "webkit",
+   "moves": 61,
+   "pictures": 61,
+   "frameP50": 14,
+   "frameP95": 19,
+   "restToFull": 635
+  }
+ ],
+ "firefox": "not run: Playwright's Firefox builds 159 (1572) and 1555 exit with 'Could not find profile folder' on this macOS version",
+ "size": {
+  "viewer.js": 27463,
+  "gzip": 8618,
+  "minified": 15521,
+  "minified+gzip": 5801
+ },
+ "earlier": {
+  "note": "same code before a CSS-only picker width cap",
   "results": [
-    {"browser":"chromium","moves":61,"pictures":61,"frameP50":12.9,"frameP95":14.3,"restToFull":623.2},
-    {"browser":"chromium --disable-gpu","moves":61,"pictures":60,"frameP50":12.9,"frameP95":14.9,"restToFull":622.6},
-    {"browser":"webkit","moves":61,"pictures":61,"frameP50":14,"frameP95":15,"restToFull":597}
-  ],
-  "firefox": "not run: Playwright's Firefox builds 159 (1572) and 1555 exit with 'Could not find profile folder' on this macOS version",
-  "size": {"viewer.js": 27463, "gzip": 8618, "minified": 15521, "minified+gzip": 5801}
+   {
+    "browser": "chromium",
+    "moves": 61,
+    "pictures": 61,
+    "frameP50": 12.9,
+    "frameP95": 14.3,
+    "restToFull": 623.2
+   },
+   {
+    "browser": "chromium --disable-gpu",
+    "moves": 61,
+    "pictures": 60,
+    "frameP50": 12.9,
+    "frameP95": 14.9,
+    "restToFull": 622.6
+   },
+   {
+    "browser": "webkit",
+    "moves": 61,
+    "pictures": 61,
+    "frameP50": 14,
+    "frameP95": 15,
+    "restToFull": 597
+   }
+  ]
+ },
+ "head": "ed8f61475"
 }
