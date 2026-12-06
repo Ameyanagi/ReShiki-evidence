@@ -1,0 +1,22 @@
+{
+ "show": 1518.0999994277954,
+ "busy": {
+  "median": 18,
+  "p95": 27.899999618530273,
+  "min": 4.40000057220459,
+  "max": 41.70000076293945,
+  "n": 80
+ },
+ "busyMs": 1486.6000003814697,
+ "idle": {
+  "median": 18.800000190734863,
+  "p95": 36.40000057220459,
+  "min": 4.899999618530273,
+  "max": 438.1000003814697,
+  "n": 80
+ },
+ "builtEvents": 1,
+ "lastBuiltMs": 2813.199999809265,
+ "threads": 8,
+ "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+}
