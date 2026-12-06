@@ -64,5 +64,35 @@
    }
   ]
  },
- "head": "ed8f61475"
+ "head": "ed8f61475",
+ "linux": {
+  "machine": "Linux x64 (Arch)",
+  "runner": "node v26 (under Bun, Firefox after Chromium in one process hangs: its juggler pipe fails about 5 s after load)",
+  "results": [
+   {
+    "browser": "chromium",
+    "moves": 61,
+    "pictures": 61,
+    "frameP50": 14.7,
+    "frameP95": 16.8,
+    "restToFull": 682.2
+   },
+   {
+    "browser": "chromium --disable-gpu",
+    "moves": 61,
+    "pictures": 60,
+    "frameP50": 14.4,
+    "frameP95": 16.7,
+    "restToFull": 676.5
+   },
+   {
+    "browser": "firefox",
+    "moves": 61,
+    "pictures": 60,
+    "frameP50": 17,
+    "frameP95": 20,
+    "restToFull": 733
+   }
+  ]
+ }
 }
