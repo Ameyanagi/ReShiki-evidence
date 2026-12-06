@@ -1,0 +1,338 @@
+{
+ "claisen-homo-mid-dark-0": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-mid-dark-1": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-mid-dark-2": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-mid-dark-3": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-mid-dark-4": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-mid-dark-5": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-mid-light-0": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-mid-light-1": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-mid-light-2": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-mid-light-3": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-mid-light-4": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-mid-light-5": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-p-dark-0": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-p-dark-1": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-p-dark-2": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-p-dark-3": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-p-dark-4": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-p-dark-5": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-p-light-0": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-p-light-1": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-p-light-2": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-p-light-3": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 1,
+  "mean": 0.0
+ },
+ "claisen-homo-p-light-4": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-p-light-5": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-r-dark-0": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-r-dark-1": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-r-dark-2": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-r-dark-3": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-r-dark-4": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-r-dark-5": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-r-light-0": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-r-light-1": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-r-light-2": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-r-light-3": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-r-light-4": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-r-light-5": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-ts-dark-0": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-ts-dark-1": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-ts-dark-2": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-ts-dark-3": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-ts-dark-4": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-ts-dark-5": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-ts-light-0": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-ts-light-1": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-ts-light-2": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-ts-light-3": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ },
+ "claisen-homo-ts-light-4": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 1,
+  "mean": 0.0
+ },
+ "claisen-homo-ts-light-5": {
+  "pixels": 705600,
+  "differ_gt16": 0,
+  "share": 0.0,
+  "max": 0,
+  "mean": 0.0
+ }
+}
