@@ -1,0 +1,5 @@
+breakpoint set -n rename
+process launch -o a.json -e a.err -- --cli calc --task orbitals --cube pause-before --orbitals HOMO water.xyz
+platform shell /bin/sh -c 'reshiki --cli calc --task orbitals --cube pause-before --orbitals HOMO --spacing 0.3 water.xyz > b.json 2> b.err; echo "run B (0.30 bohr) exit $?"; echo "homo.cube after B: $(sed -n 4p pause-before/homo.cube)"'
+breakpoint disable
+process continue

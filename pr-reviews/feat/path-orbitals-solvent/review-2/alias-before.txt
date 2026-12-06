@@ -1,0 +1,7 @@
+head 22af6e348, macOS arm64 APFS
+$ reshiki --cli path-orbitals --from gfn2-water --json café(NFC) --svg café(NFD)
+exit 1 after 10 s
+Computing orbitals at 30 path frames
+reshiki: error: café exists already
+files left: 'café' 
+café: {"crossings":[{"channel":0,"circled":false,"coordinate":-6.8

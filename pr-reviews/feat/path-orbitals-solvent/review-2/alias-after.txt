@@ -1,0 +1,5 @@
+head 64091f119, macOS arm64 APFS
+$ reshiki --cli path-orbitals --from gfn2-water --json café(NFC) --svg café(NFD)
+exit 1 after 0 s
+reshiki: error: --json and --svg both name café
+files left: 

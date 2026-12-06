@@ -1,0 +1,10 @@
+Two runs into one DIR. Run A (default 0.25 bohr) is paused in lldb at its link into DIR;
+run B (--spacing 0.3) runs to completion; then A continues.
+(lldb script: pause-after.lldb, breakpoints on link/linkat; head adb1ed052)
+
+run B (0.30 bohr) exit 0
+homo.cube after B:    39     0.300000     0.000000     0.000000
+run A exit 1, stderr: reshiki: error: pause-after/homo.cube already exists
+homo.cube after A:    39     0.300000     0.000000     0.000000
+DIR holds only: homo.cube (no staging folder)
+=> The link refuses to replace B's cube; A fails loudly and leaves nothing behind.

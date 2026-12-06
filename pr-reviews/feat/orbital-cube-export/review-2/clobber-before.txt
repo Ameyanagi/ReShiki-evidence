@@ -1,0 +1,9 @@
+Two runs into one DIR. Run A (default 0.25 bohr) is paused in lldb at its rename into DIR,
+after its existence check; run B (--spacing 0.3) runs to completion; then A continues.
+(lldb script: pause.lldb; head b44101de8)
+
+run B (0.30 bohr) exit 0
+homo.cube after B:    39     0.300000     0.000000     0.000000
+run A exit 0, stderr: ''
+homo.cube after A:    47     0.250000     0.000000     0.000000
+=> B reported success, then A silently replaced B's homo.cube.
