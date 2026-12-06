@@ -1,0 +1,28 @@
+$ reshiki --cli render-orbital water.xyz --size 600 -o water-homo.png
+{"file":"water-homo.png","orbital":"HOMO","spin":null,"energy_ev":-12.17689740514204,"iso":0.05,"recomputed":false}
+(exit 0)
+$ reshiki --cli render-orbital water.xyz --orbital LUMO --size 600 -o water-lumo.png
+{"file":"water-lumo.png","orbital":"LUMO","spin":null,"energy_ev":2.4527777031206206,"iso":0.05,"recomputed":false}
+(exit 0)
+$ reshiki --cli render-orbital butadiene.rsk --size 600 -o butadiene-homo.png
+{"file":"butadiene-homo.png","orbital":"HOMO","spin":null,"energy_ev":-9.57040958147662,"iso":0.05,"recomputed":false}
+(exit 0)
+$ reshiki --cli render-orbital butadiene.rsk --orbital LUMO --rotation 0.92,0.38,0,0 --size 600 -o butadiene-lumo.png
+{"file":"butadiene-lumo.png","orbital":"LUMO","spin":null,"energy_ev":0.32990041472549914,"iso":0.05,"recomputed":false}
+(exit 0)
+$ reshiki --cli render-orbital butadiene.rsk -o butadiene-homo.svg
+{"file":"butadiene-homo.svg","orbital":"HOMO","spin":null,"energy_ev":-9.57040958147662,"iso":0.05,"recomputed":false}
+(exit 0)
+$ reshiki --cli render-orbital butadiene.rsk -o butadiene-homo.svg
+reshiki: error: butadiene-homo.svg exists; pass --force to replace
+(exit 1)
+$ reshiki --cli render-orbital water.xyz --orbital HOMO+1 -o x.png
+reshiki: --orbital must be HOMO, LUMO, HOMO-n, LUMO+n or a 1-based MO number
+(exit 2)
+$ reshiki --cli render-orbital butadiene.rsk --method gfn2 -o x.svg
+reshiki: --method is only for .xyz input
+(exit 2)
+$ reshiki --cli render-orbital butadiene-light.rsk --size 600 -o butadiene-light-homo.png
+reshiki: this file keeps no coefficients for that orbital; recomputing them with xTB
+{"file":"butadiene-light-homo.png","orbital":"HOMO","spin":null,"energy_ev":-9.570355195205611,"iso":0.05,"recomputed":true}
+(exit 0)
