@@ -1,0 +1,31 @@
+Preparing endpoints
+Interpolating the path
+Running climbing-image NEB
+NEB 10: max force 0.0920 Eh/bohr, climbing image pending
+NEB 20: max force 0.0856 Eh/bohr, climbing image pending
+NEB 30: max force 0.0514 Eh/bohr, climbing image 11
+NEB 40: max force 0.0513 Eh/bohr, climbing image 11
+NEB 50: max force 0.0499 Eh/bohr, climbing image 11
+NEB 60: max force 0.0464 Eh/bohr, climbing image 11
+NEB 70: max force 0.0455 Eh/bohr, climbing image 10
+NEB 80: max force 0.0430 Eh/bohr, climbing image 10
+NEB 90: max force 0.0260 Eh/bohr, climbing image 10
+NEB 100: max force 0.0160 Eh/bohr, climbing image 10
+NEB 110: max force 0.0119 Eh/bohr, climbing image 9
+NEB 120: max force 0.0117 Eh/bohr, climbing image 9
+NEB 130: max force 0.0099 Eh/bohr, climbing image 9
+Refining the saddle
+Saddle 10: max gradient 0.0033 Eh/bohr
+Saddle 20: max gradient 0.0023 Eh/bohr
+Saddle 30: max gradient 0.0011 Eh/bohr
+Analyzing TS frequencies
+Tracing both IRC branches
+Transition state · g-xTB · axtb 0.2.0/648ca6fe0beea6d3c429a8f6b17f9da85d98692e · charge 0 · uhf 0
+Reactant      -183.81313267 Eh
+Product       -183.87071139 Eh
+TS            -183.81032838 Eh
+Barrier       forward 1.76 kcal/mol · reverse 37.89 kcal/mol
+Imaginary     1 · -111.7 cm-1 (worker check: 1 · -111.7 cm-1)
+IRC           connects reactant and product
+Path          21 images · NEB converged in 135 iterations · saddle in 34 steps
+Work          3,842 gradients · 5 Hessians · 210.7 s
