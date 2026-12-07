@@ -1,0 +1,31 @@
+$ reshiki --cli ts --method gxtb --reactant reactant.xyz --product product.xyz --workers 2
+Preparing endpoints
+Interpolating the path
+Running climbing-image NEB
+NEB 10: max force 0.0925 Eh/bohr, climbing image pending
+NEB 20: max force 0.0853 Eh/bohr, climbing image pending
+NEB 30: max force 0.0504 Eh/bohr, climbing image 8
+NEB 40: max force 0.0503 Eh/bohr, climbing image 8
+NEB 50: max force 0.0493 Eh/bohr, climbing image 8
+NEB 60: max force 0.0464 Eh/bohr, climbing image 8
+NEB 70: max force 0.0576 Eh/bohr, climbing image 8
+NEB 80: max force 0.0483 Eh/bohr, climbing image 7
+NEB 90: max force 0.0446 Eh/bohr, climbing image 7
+NEB 100: max force 0.0208 Eh/bohr, climbing image 7
+NEB 110: max force 0.0119 Eh/bohr, climbing image 7
+Refining the saddle
+Saddle 10: max gradient 0.0071 Eh/bohr
+Saddle 20: max gradient 0.0037 Eh/bohr
+Saddle 30: max gradient 0.0023 Eh/bohr
+Analyzing TS frequencies
+Transition state · g-xTB · axtb 0.2.0/648ca6fe0beea6d3c429a8f6b17f9da85d98692e · charge 0 · uhf 0
+Reactant      -183.81313267 Eh
+Product       -183.87071139 Eh
+TS            -183.81024476 Eh
+Barrier       unavailable · g-xTB candidate is unverified
+Imaginary     0 · 70.8 cm-1 (worker check: 0 · 70.8 cm-1)
+IRC           skipped (saddle refinement did not converge (followed mode lost))
+Path          15 images · NEB converged in 115 iterations · saddle unconverged after 30 steps
+Work          1,553 gradients · 7 Hessians · 3.9 s
+reshiki: saddle refinement did not converge (followed mode lost)
+exit=1

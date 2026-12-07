@@ -1,0 +1,18 @@
+$ reshiki --cli ts --reactant reactant.xyz --form 1-3 --form 2-5 --workers 2
+Building the product endpoint
+Preparing endpoints
+Interpolating the path
+Running climbing-image NEB
+Refining the saddle
+Analyzing TS frequencies
+Transition state · GFN2-xTB · axtb 0.2.0/648ca6fe0beea6d3c429a8f6b17f9da85d98692e · charge 0 · uhf 0
+Reactant      -18.35440438 Eh
+Product       -18.35440436 Eh
+TS            -18.35440436 Eh
+Barrier       forward 0.00 kcal/mol · reverse -0.00 kcal/mol
+Imaginary     0 · 114.5 cm-1 (worker check: 0 · 114.5 cm-1)
+IRC           skipped (expected one imaginary frequency below -50 cm-1, found 0)
+Path          15 images · NEB converged in 5 iterations · saddle in 0 steps
+Work          213 gradients · 2 Hessians · 0.1 s
+reshiki: expected one imaginary frequency below -50 cm-1, found 0
+exit=1

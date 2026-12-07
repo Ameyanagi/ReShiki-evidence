@@ -1,0 +1,32 @@
+# reshiki 0.17.1-nightly.20261207.47723050465.1 · macOS arm64 · axtb 0.2.0 (648ca6fe)
+
+$ reshiki --cli name --smiles '[O-][O+]=O'
+reshiki: error: This structure can't be named locally yet: openclatura: no supported parent skeleton
+exit=1
+$ reshiki --cli name --smiles 'O=[O+][O-]'
+reshiki: error: This structure can't be named locally yet: openclatura: no supported parent skeleton
+exit=1
+$ reshiki --cli name --smiles 'CC(=O)O'
+acetic acid
+exit=0
+$ reshiki --cli name --smiles '[N-]=[N+]=N'
+reshiki: error: This structure can't be named locally yet: openclatura: no supported parent skeleton
+exit=1
+$ reshiki --cli name --smiles 'C[N+](=O)[O-]'
+nitromethane
+exit=0
+$ reshiki --cli name --smiles '[O-][O+]=O' --json
+reshiki: error: This structure can't be named locally yet: openclatura: no supported parent skeleton
+exit=1
+$ reshiki --cli name --smiles 'O=O'
+dioxidene
+exit=0
+$ reshiki --cli name --smiles 'OO'
+hydrogen peroxide
+exit=0
+$ reshiki --cli name --smiles '[O]'
+reshiki: error: This structure can't be named locally yet: openclatura: this neutral radical's parent or characteristic group is not supported
+exit=1
+$ reshiki --cli name --smiles 'O'
+water
+exit=0

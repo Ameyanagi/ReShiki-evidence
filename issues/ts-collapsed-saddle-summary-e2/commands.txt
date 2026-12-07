@@ -1,0 +1,22 @@
+# reshiki 0.17.1-nightly.20261207.47723050465.1 · macOS arm64 · axtb 0.2.0 (648ca6fe)
+# inputs: reactant.xyz (HO- ... CH3CH2Br, anti), product.xyz (H2O + CH2=CH2 + Br-), atom-mapped
+
+$ reshiki --cli ts --method gxtb --reactant reactant.xyz --product product.xyz --charge -1 --workers 2
+Preparing endpoints
+Interpolating the path
+Running climbing-image NEB
+Refining the saddle
+Analyzing TS frequencies
+Transition state · g-xTB · axtb 0.2.0/648ca6fe0beea6d3c429a8f6b17f9da85d98692e · charge -1 · uhf 0
+Reactant      -2729.05691208 Eh
+Product       -2729.13454509 Eh
+TS            -2668.94849483 Eh
+Barrier       unavailable · SCF retry settings used during frequencies
+Imaginary     7 · -281846.5 cm-1 (worker check: 7 · -281846.5 cm-1)
+IRC           skipped (saddle refinement did not converge (energy ceiling exhausted))
+Path          15 images · NEB converged in 194 iterations · saddle unconverged after 0 steps
+Work          2,617 gradients · 3 Hessians · 3.2 s
+reshiki: Barrier unverified because frequencies used SCF retry settings
+reshiki: saddle refinement did not converge (energy ceiling exhausted)
+reshiki: 1 evaluation needed a higher electronic temperature (up to 1000 K) · frequency analysis
+exit=1

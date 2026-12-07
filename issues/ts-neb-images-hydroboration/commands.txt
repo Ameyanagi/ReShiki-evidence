@@ -1,0 +1,76 @@
+# reshiki 0.17.1-nightly.20261207.47723050465.1 · macOS arm64 · axtb 0.2.0 (648ca6fe)
+# inputs: reactant.xyz (Me2BH···ethylene complex: 1 B, 2 H(B), 5-6 C), product.xyz (atom-mapped ethyl-dimethylborane)
+
+$ reshiki --cli ts --reactant reactant.xyz --form 1-5 --form 2-6 --break 1-2 --workers 2
+Building the product endpoint
+Preparing endpoints
+Interpolating the path
+Running climbing-image NEB
+Refining the saddle
+Analyzing TS frequencies
+Transition state · GFN2-xTB · axtb 0.2.0/648ca6fe0beea6d3c429a8f6b17f9da85d98692e · charge 0 · uhf 0
+Reactant      -15.33838903 Eh
+Product       -15.38822061 Eh
+TS            -15.33323419 Eh
+Barrier       forward 3.23 kcal/mol · reverse 34.50 kcal/mol
+Imaginary     0 · 21.4 cm-1 (worker check: 0 · 21.4 cm-1)
+IRC           skipped (saddle refinement did not converge (recovery Hessian budget exhausted))
+Path          15 images · NEB converged in 137 iterations · saddle unconverged after 6 steps
+Work          2,093 gradients · 10 Hessians · 1.3 s
+reshiki: saddle refinement did not converge (recovery Hessian budget exhausted)
+exit=1
+
+$ reshiki --cli ts --reactant reactant.xyz --form 1-5 --form 2-6 --break 1-2 --images 21 --workers 2
+Building the product endpoint
+Preparing endpoints
+Interpolating the path
+Running climbing-image NEB
+Refining the saddle
+Analyzing TS frequencies
+Tracing both IRC branches
+Transition state · GFN2-xTB · axtb 0.2.0/648ca6fe0beea6d3c429a8f6b17f9da85d98692e · charge 0 · uhf 0
+Reactant      -15.33838903 Eh
+Product       -15.38822061 Eh
+TS            -15.33352601 Eh
+Barrier       forward 3.05 kcal/mol · reverse 34.32 kcal/mol
+Imaginary     1 · -470.2 cm-1 (worker check: 1 · -470.2 cm-1)
+IRC           connects reactant and product
+Path          21 images · NEB converged in 132 iterations · saddle in 39 steps
+Work          4,067 gradients · 9 Hessians · 2.8 s
+exit=0
+
+$ reshiki --cli ts --method gxtb --reactant reactant.xyz --product product.xyz --workers 2
+Preparing endpoints
+Interpolating the path
+Running climbing-image NEB
+Refining the saddle
+Analyzing TS frequencies
+Transition state · g-xTB · axtb 0.2.0/648ca6fe0beea6d3c429a8f6b17f9da85d98692e · charge 0 · uhf 0
+Reactant      -183.81313267 Eh
+Product       -183.87071139 Eh
+TS            -183.81024476 Eh
+Barrier       unavailable · g-xTB candidate is unverified
+Imaginary     0 · 70.8 cm-1 (worker check: 0 · 70.8 cm-1)
+IRC           skipped (saddle refinement did not converge (followed mode lost))
+Path          15 images · NEB converged in 115 iterations · saddle unconverged after 30 steps
+Work          1,553 gradients · 7 Hessians · 3.9 s
+reshiki: saddle refinement did not converge (followed mode lost)
+exit=1
+
+$ reshiki --cli ts --method gxtb --reactant reactant.xyz --product product.xyz --images 21 --workers 2
+Preparing endpoints
+Interpolating the path
+Running climbing-image NEB
+Refining the saddle
+Analyzing TS frequencies
+Tracing both IRC branches
+Transition state · g-xTB · axtb 0.2.0/648ca6fe0beea6d3c429a8f6b17f9da85d98692e · charge 0 · uhf 0
+Reactant      -183.81313267 Eh
+Product       -183.87071139 Eh
+TS            -183.81032838 Eh
+Barrier       forward 1.76 kcal/mol · reverse 37.89 kcal/mol
+Imaginary     1 · -111.7 cm-1 (worker check: 1 · -111.7 cm-1)
+IRC           connects reactant and product
+Path          21 images · NEB converged in 135 iterations · saddle in 34 steps
+Work          3,842 gradients · 5 Hessians · 9.9 s
+exit=0

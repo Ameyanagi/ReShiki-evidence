@@ -1,0 +1,31 @@
+$ reshiki --cli ts --reactant reactant.xyz --form 1-5 --form 2-6 --break 1-2 --workers 2
+Building the product endpoint
+Preparing endpoints
+Interpolating the path
+Running climbing-image NEB
+NEB 10: max force 0.0716 Eh/bohr, climbing image pending
+NEB 20: max force 0.0696 Eh/bohr, climbing image pending
+NEB 30: max force 0.0517 Eh/bohr, climbing image 8
+NEB 40: max force 0.0517 Eh/bohr, climbing image 8
+NEB 50: max force 0.0512 Eh/bohr, climbing image 8
+NEB 60: max force 0.0441 Eh/bohr, climbing image 8
+NEB 70: max force 0.0672 Eh/bohr, climbing image 8
+NEB 80: max force 0.0376 Eh/bohr, climbing image 8
+NEB 90: max force 0.0120 Eh/bohr, climbing image 8
+NEB 100: max force 0.0198 Eh/bohr, climbing image 8
+NEB 110: max force 0.0195 Eh/bohr, climbing image 7
+NEB 120: max force 0.0192 Eh/bohr, climbing image 7
+NEB 130: max force 0.0167 Eh/bohr, climbing image 7
+Refining the saddle
+Analyzing TS frequencies
+Transition state · GFN2-xTB · axtb 0.2.0/648ca6fe0beea6d3c429a8f6b17f9da85d98692e · charge 0 · uhf 0
+Reactant      -15.33838903 Eh
+Product       -15.38822061 Eh
+TS            -15.33323419 Eh
+Barrier       forward 3.23 kcal/mol · reverse 34.50 kcal/mol
+Imaginary     0 · 21.4 cm-1 (worker check: 0 · 21.4 cm-1)
+IRC           skipped (saddle refinement did not converge (recovery Hessian budget exhausted))
+Path          15 images · NEB converged in 137 iterations · saddle unconverged after 6 steps
+Work          2,093 gradients · 10 Hessians · 1.3 s
+reshiki: saddle refinement did not converge (recovery Hessian budget exhausted)
+exit=1
