@@ -57,6 +57,7 @@
             "unpaired_electrons": 0
           }
         ],
+        "source": "inferred",
         "stoichiometry": "2→2",
         "ts_eligible": false,
         "ts_reason": "Transition-state search handles 1→1, 1→2 and 2→1 reactions. Reaction energy works for any stoichiometry."
@@ -126,6 +127,7 @@
             "unpaired_electrons": 0
           }
         ],
+        "source": "inferred",
         "stoichiometry": "1→3",
         "ts_eligible": false,
         "ts_reason": "Products have one more Cl relative to reactants"
@@ -199,6 +201,7 @@
             "unpaired_electrons": 0
           }
         ],
+        "source": "inferred",
         "stoichiometry": "3→2",
         "ts_eligible": false,
         "ts_reason": "Products have charge −1 relative to reactants"
