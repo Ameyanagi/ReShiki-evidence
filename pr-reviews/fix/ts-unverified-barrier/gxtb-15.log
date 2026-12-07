@@ -25,6 +25,5 @@ Barrier       unavailable · g-xTB candidate is unverified
 Imaginary     0 · 70.8 cm-1 (worker check: 0 · 70.8 cm-1)
 IRC           skipped (saddle refinement did not converge (followed mode lost))
 Path          15 images · NEB converged in 115 iterations · saddle unconverged after 30 steps
-Work          1,553 gradients · 7 Hessians · 91.7 s
-reshiki: saddle refinement did not converge (followed mode lost)
-reshiki: Try a finer band with --images 21.
+Work          1,553 gradients · 7 Hessians · 100.4 s
+reshiki: saddle refinement did not converge (followed mode lost) · try a finer band with --images 21

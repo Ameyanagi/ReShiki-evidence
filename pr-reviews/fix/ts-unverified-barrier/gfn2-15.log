@@ -25,6 +25,5 @@ Barrier       unavailable · GFN2-xTB candidate is unverified
 Imaginary     0 · 21.4 cm-1 (worker check: 0 · 21.4 cm-1)
 IRC           skipped (saddle refinement did not converge (recovery Hessian budget exhausted))
 Path          15 images · NEB converged in 137 iterations · saddle unconverged after 6 steps
-Work          2,093 gradients · 10 Hessians · 70.0 s
-reshiki: saddle refinement did not converge (recovery Hessian budget exhausted)
-reshiki: Try a finer band with --images 21.
+Work          2,093 gradients · 10 Hessians · 60.4 s
+reshiki: saddle refinement did not converge (recovery Hessian budget exhausted) · try a finer band with --images 21

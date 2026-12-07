@@ -2,7 +2,7 @@
 
 The [reported inputs and nightly output](https://github.com/Ameyanagi/ReShiki-evidence/tree/c307a0c4ed876e88cc584c8adb44585a773fcf41/issues/ts-neb-images-hydroboration) show the initial 15-image GFN2-xTB run printing a 3.23 kcal/mol barrier even though refinement failed. The g-xTB run withheld the barrier. Both searches failed without an image-count hint.
 
-With build `b10e99c99` on macOS arm64, the same 15-image searches exit 1, report an unverified candidate, set both numeric barriers to null in JSON and suggest `--images 21`. At 21 images both searches exit 0 with one imaginary mode and connected IRCs.
+With build `3d719b2ea` on macOS arm64, the same 15-image searches exit 1, report an unverified candidate, set both numeric barriers to null in JSON and include the same `--images 21` hint in stderr and both JSON reason fields. The 21-image controls from build `b10e99c99` both exited 0 with one imaginary mode and connected IRCs.
 
 | Method | Images | Terminal output | JSON report |
 | --- | ---: | --- | --- |
