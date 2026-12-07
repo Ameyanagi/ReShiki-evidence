@@ -217,5 +217,67 @@
    "chromium rest FAIL [\"no turning cursor after reattaching\"]",
    "serve.ts symlink examples/leak.json -> ../package.json: 3bdcffce2 200, new 404"
   ]
+ },
+ "round3-fixes": {
+  "head": "07724faee",
+  "note": "all checks pass, including the round-3 fixes; macOS load was about 20 from other builds",
+  "macOS arm64": [
+   {
+    "browser": "chromium",
+    "moves": 60,
+    "pictures": 60,
+    "frameP50": 15.9,
+    "frameP95": 18.3,
+    "restToFull": 631.6
+   },
+   {
+    "browser": "chromium --disable-gpu",
+    "moves": 60,
+    "pictures": 61,
+    "frameP50": 17.7,
+    "frameP95": 22.2,
+    "restToFull": 666
+   },
+   {
+    "browser": "webkit",
+    "moves": 60,
+    "pictures": 60,
+    "frameP50": 19,
+    "frameP95": 23,
+    "restToFull": 626
+   }
+  ],
+  "Linux x64": [
+   {
+    "browser": "chromium",
+    "moves": 60,
+    "pictures": 60,
+    "frameP50": 15.1,
+    "frameP95": 17.4,
+    "restToFull": 554.8
+   },
+   {
+    "browser": "chromium --disable-gpu",
+    "moves": 60,
+    "pictures": 61,
+    "frameP50": 15.1,
+    "frameP95": 16.6,
+    "restToFull": 549.3
+   },
+   {
+    "browser": "firefox",
+    "moves": 60,
+    "pictures": 60,
+    "frameP50": 17,
+    "frameP95": 20,
+    "restToFull": 612
+   }
+  ],
+  "old-code": [
+   "Round 3, new checks against 6114b280a:",
+   "Linux x64 Chromium, sources (soft asserts): FAIL [\"on a beta-only file, 0 is its beta orbital\",\"an orbital set in the error listener wins\"]",
+   "bun scene.test.ts with 6114b280a api.js: FAIL (This file has no calculation result 5) - result read twice",
+   "cargo test a_light_save_opens_its_first_result_in_file_order_by_default with 6114b280a orbital_scene.rs: FAILED (opened result 1, the single geometry)"
+  ]
  }
 }
