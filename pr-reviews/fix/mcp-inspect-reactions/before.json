@@ -1,0 +1,10 @@
+{
+  "scheme.rsk": {
+    "arrows": 1,
+    "reactions": []
+  },
+  "mechanism.rsk": {
+    "arrows": 4,
+    "reactions": []
+  }
+}

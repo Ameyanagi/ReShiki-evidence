@@ -1,0 +1,208 @@
+{
+  "scheme.rsk": {
+    "arrows": 1,
+    "reactions": [
+      {
+        "agents": [],
+        "annotations": [],
+        "arrow": "7",
+        "balance": {
+          "balanced": true,
+          "charge_balanced": true,
+          "mass_balanced": true
+        },
+        "conditions": [
+          "SN2"
+        ],
+        "errors": [],
+        "products": [
+          {
+            "atoms": [
+              "4",
+              "5"
+            ],
+            "charge": 0,
+            "coefficient": 1,
+            "formula": "CH3Cl",
+            "unpaired_electrons": 0
+          },
+          {
+            "atoms": [
+              "6"
+            ],
+            "charge": -1,
+            "coefficient": 1,
+            "formula": "Br",
+            "unpaired_electrons": 0
+          }
+        ],
+        "reactants": [
+          {
+            "atoms": [
+              "1"
+            ],
+            "charge": -1,
+            "coefficient": 1,
+            "formula": "Cl",
+            "unpaired_electrons": 0
+          },
+          {
+            "atoms": [
+              "2",
+              "3"
+            ],
+            "charge": 0,
+            "coefficient": 1,
+            "formula": "CH3Br",
+            "unpaired_electrons": 0
+          }
+        ],
+        "stoichiometry": "2→2",
+        "ts_eligible": false,
+        "ts_reason": "Transition-state search handles 1→1, 1→2 and 2→1 reactions. Reaction energy works for any stoichiometry."
+      }
+    ]
+  },
+  "mechanism.rsk": {
+    "arrows": 4,
+    "reactions": [
+      {
+        "agents": [],
+        "annotations": [],
+        "arrow": "19",
+        "balance": {
+          "balanced": false,
+          "charge_balanced": true,
+          "mass_balanced": false
+        },
+        "conditions": [],
+        "errors": [
+          "Products have one more Cl relative to reactants"
+        ],
+        "products": [
+          {
+            "atoms": [
+              "7"
+            ],
+            "charge": 0,
+            "coefficient": 1,
+            "formula": "Cl",
+            "unpaired_electrons": 0
+          },
+          {
+            "atoms": [
+              "8",
+              "10",
+              "11",
+              "12"
+            ],
+            "charge": 0,
+            "coefficient": 1,
+            "formula": "CH3",
+            "unpaired_electrons": 0
+          },
+          {
+            "atoms": [
+              "9"
+            ],
+            "charge": 0,
+            "coefficient": 1,
+            "formula": "Br",
+            "unpaired_electrons": 0
+          }
+        ],
+        "reactants": [
+          {
+            "atoms": [
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "charge": 0,
+            "coefficient": 1,
+            "formula": "CH3Br",
+            "unpaired_electrons": 0
+          }
+        ],
+        "stoichiometry": "1→3",
+        "ts_eligible": false,
+        "ts_reason": "Products have one more Cl relative to reactants"
+      },
+      {
+        "agents": [],
+        "annotations": [],
+        "arrow": "20",
+        "balance": {
+          "balanced": false,
+          "charge_balanced": false,
+          "mass_balanced": true
+        },
+        "conditions": [],
+        "errors": [
+          "Products have charge −1 relative to reactants"
+        ],
+        "products": [
+          {
+            "atoms": [
+              "13",
+              "14",
+              "15",
+              "16",
+              "17"
+            ],
+            "charge": 0,
+            "coefficient": 1,
+            "formula": "CH3Cl",
+            "unpaired_electrons": 0
+          },
+          {
+            "atoms": [
+              "18"
+            ],
+            "charge": -1,
+            "coefficient": 1,
+            "formula": "Br",
+            "unpaired_electrons": 0
+          }
+        ],
+        "reactants": [
+          {
+            "atoms": [
+              "7"
+            ],
+            "charge": 0,
+            "coefficient": 1,
+            "formula": "Cl",
+            "unpaired_electrons": 0
+          },
+          {
+            "atoms": [
+              "8",
+              "10",
+              "11",
+              "12"
+            ],
+            "charge": 0,
+            "coefficient": 1,
+            "formula": "CH3",
+            "unpaired_electrons": 0
+          },
+          {
+            "atoms": [
+              "9"
+            ],
+            "charge": 0,
+            "coefficient": 1,
+            "formula": "Br",
+            "unpaired_electrons": 0
+          }
+        ],
+        "stoichiometry": "3→2",
+        "ts_eligible": false,
+        "ts_reason": "Products have charge −1 relative to reactants"
+      }
+    ]
+  }
+}
