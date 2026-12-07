@@ -1,0 +1,14 @@
+Preparing endpoints
+Refining the saddle
+Saddle 10: max gradient 5.7010 Eh/bohr
+Saddle 20: max gradient 0.6233 Eh/bohr
+Saddle 30: max gradient 0.2859 Eh/bohr
+Saddle 40: max gradient 0.2762 Eh/bohr
+Saddle 50: max gradient 0.1791 Eh/bohr
+Saddle 60: max gradient 0.1448 Eh/bohr
+Saddle 70: max gradient 0.1469 Eh/bohr
+Saddle 80: max gradient 0.2541 Eh/bohr
+Saddle 90: max gradient 0.2753 Eh/bohr
+Saddle 100: max gradient 0.2107 Eh/bohr
+Analyzing TS frequencies
+reshiki: saddle refinement did not converge (accepted-step limit)

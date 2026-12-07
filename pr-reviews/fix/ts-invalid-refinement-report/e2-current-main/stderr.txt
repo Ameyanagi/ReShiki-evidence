@@ -1,0 +1,23 @@
+Preparing endpoints
+Interpolating the path
+Running climbing-image NEB
+NEB 10: max force 0.1003 Eh/bohr, climbing image pending
+NEB 20: max force 0.0974 Eh/bohr, climbing image pending
+NEB 30: max force 0.0634 Eh/bohr, climbing image 3
+NEB 40: max force 0.0629 Eh/bohr, climbing image 3
+NEB 50: max force 0.0571 Eh/bohr, climbing image 3
+NEB 60: max force 0.0301 Eh/bohr, climbing image 3
+NEB 70: max force 0.0527 Eh/bohr, climbing image 2
+NEB 80: max force 0.0396 Eh/bohr, climbing image 2
+NEB 90: max force 0.0246 Eh/bohr, climbing image 2
+NEB 100: max force 0.0264 Eh/bohr, climbing image 2
+NEB 110: max force 0.0264 Eh/bohr, climbing image 2
+NEB 120: max force 0.0109 Eh/bohr, climbing image 2
+NEB 130: max force 0.0264 Eh/bohr, climbing image 2
+NEB 140: max force 0.0461 Eh/bohr, climbing image 2
+NEB 150: max force 0.0845 Eh/bohr, climbing image 2
+NEB 160: max force 0.0343 Eh/bohr, climbing image 2
+NEB 170: max force 0.0226 Eh/bohr, climbing image 2
+NEB 180: max force 0.0182 Eh/bohr, climbing image 2
+NEB 190: max force 0.0066 Eh/bohr, climbing image 2
+reshiki: error: no barrier along the path: the climbing image is lower than the reactant endpoint
