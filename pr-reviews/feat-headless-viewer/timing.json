@@ -279,5 +279,64 @@
    "bun scene.test.ts with 6114b280a api.js: FAIL (This file has no calculation result 5) - result read twice",
    "cargo test a_light_save_opens_its_first_result_in_file_order_by_default with 6114b280a orbital_scene.rs: FAILED (opened result 1, the single geometry)"
   ]
+ },
+ "round4-fix": {
+  "head": "aaf086920",
+  "note": "all checks pass; macOS load was 18-33 from other builds",
+  "macOS arm64": [
+   {
+    "browser": "chromium",
+    "moves": 60,
+    "pictures": 60,
+    "frameP50": 16.5,
+    "frameP95": 21,
+    "restToFull": 674.8
+   },
+   {
+    "browser": "chromium --disable-gpu",
+    "moves": 60,
+    "pictures": 60,
+    "frameP50": 16,
+    "frameP95": 18.1,
+    "restToFull": 640
+   },
+   {
+    "browser": "webkit",
+    "moves": 60,
+    "pictures": 61,
+    "frameP50": 17,
+    "frameP95": 20,
+    "restToFull": 611
+   }
+  ],
+  "Linux x64": [
+   {
+    "browser": "chromium",
+    "moves": 60,
+    "pictures": 61,
+    "frameP50": 14.1,
+    "frameP95": 16.6,
+    "restToFull": 563.7
+   },
+   {
+    "browser": "chromium --disable-gpu",
+    "moves": 60,
+    "pictures": 60,
+    "frameP50": 15,
+    "frameP95": 17.2,
+    "restToFull": 546
+   },
+   {
+    "browser": "firefox",
+    "moves": 60,
+    "pictures": 61,
+    "frameP50": 15,
+    "frameP95": 20,
+    "restToFull": 621
+   }
+  ],
+  "old-code": [
+   "Linux x64 Chromium, sources on 07724faee: FAIL microtask-later and task-later error-listener switches (ready rejected with invalid_arguments)"
+  ]
  }
 }
