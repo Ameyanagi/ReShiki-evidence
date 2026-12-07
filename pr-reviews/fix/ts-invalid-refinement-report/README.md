@@ -24,13 +24,19 @@ Both builds ran the refinement from the same saved geometry and reached the acce
 | --- | --- | --- |
 | Headline | Transition state · g-xTB | Unverified candidate · g-xTB |
 | Structure | `ts.xyz` | `candidate.xyz` |
-| Transition-state Hessian | `ts.hess` | Omitted |
+| Hessian | `ts.hess` | `candidate.hess` |
 | IRC file | TS frame despite skipped IRC | Omitted |
 | JSON structure and energy | `structures.ts`, `energies.ts` | `structures.candidate`, `energies.candidate` |
 
 [Before stdout](e2-direct-before/stdout.txt) · [Before files](e2-direct-before/outputs.txt) · [After stdout](e2-direct-after/stdout.txt) · [After files](e2-direct-after/outputs.txt) · [After report](e2-direct-after/report.json) · [Candidate](e2-direct-after/candidate.xyz)
 
-The optimizer regression replays both a 0.164 Å separation and a trial 60 Eh above the evaluated band after ceiling exhaustion. Both stop before frequency analysis. The CLI regressions check that the highest interior NEB image is retained after geometry rejection and that the saddle or IRC failure appears ahead of SCF retry context.
+`export-input --program orca --job ts --hessian candidate.hess` carries the candidate Hessian into an [ORCA OptTS input](e2-direct-after/opt-ts.inp) with `InHess Read`.
+
+The optimizer regression replays both a 0.164 Å separation and a trial 60 Eh above the evaluated band after ceiling exhaustion. Both stop before frequency analysis, as does a 0.4 Å pair when refinement exhausts its radius. A midpoint 12 kcal/mol above the band is retained as an unverified candidate. The CLI regressions check that the highest interior NEB image is retained after geometry rejection and that the saddle or IRC failure appears ahead of SCF retry context.
+
+## Retry context after a hard failure
+
+With identical E2 endpoints and an initial SCF limit of one iteration, the command reports the collapsed endpoints first. The 1000 K retry note follows, and the JSON failure reason contains the endpoint error. [Diagnostics](heated-failure/stderr.txt) · [Report](heated-failure/report.json)
 
 ## Desktop
 

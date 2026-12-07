@@ -6,4 +6,4 @@ Barrier       unavailable · g-xTB candidate is unverified
 Imaginary     2 · -2063.3 cm-1 (worker check: 2 · -2063.3 cm-1)
 IRC           skipped (saddle refinement did not converge (accepted-step limit))
 Path          R / candidate / P profile · saddle unconverged after 100 steps
-Work          177 gradients · 3 Hessians · 12.6 s
+Work          177 gradients · 3 Hessians · 11.4 s

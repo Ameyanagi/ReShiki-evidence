@@ -1,0 +1,3 @@
+Preparing endpoints
+reshiki: error: reactant and product are the same structure after endpoint preparation. Try a different starting complex.
+reshiki: 30 evaluations needed a higher electronic temperature (up to 1000 K) · endpoint evaluation
