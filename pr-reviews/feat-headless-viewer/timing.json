@@ -152,5 +152,70 @@
    "reversed": "FAIL reactant 4 to product 0, then over: 4",
    "reattach": "FAIL reattached with the new file"
   }
+ },
+ "recheck-fixes": {
+  "head": "cdc622695",
+  "note": "all checks pass, including the re-check fixes; macOS load was 20-29 from other builds",
+  "macOS arm64": [
+   {
+    "browser": "chromium",
+    "moves": 60,
+    "pictures": 60,
+    "frameP50": 14.4,
+    "frameP95": 16.3,
+    "restToFull": 538.4
+   },
+   {
+    "browser": "chromium --disable-gpu",
+    "moves": 60,
+    "pictures": 61,
+    "frameP50": 15.6,
+    "frameP95": 17.8,
+    "restToFull": 620.8
+   },
+   {
+    "browser": "webkit",
+    "moves": 60,
+    "pictures": 61,
+    "frameP50": 16,
+    "frameP95": 19,
+    "restToFull": 578
+   }
+  ],
+  "Linux x64": [
+   {
+    "browser": "chromium",
+    "moves": 60,
+    "pictures": 61,
+    "frameP50": 14.2,
+    "frameP95": 17.3,
+    "restToFull": 549.6
+   },
+   {
+    "browser": "chromium --disable-gpu",
+    "moves": 60,
+    "pictures": 61,
+    "frameP50": 15.2,
+    "frameP95": 17.7,
+    "restToFull": 541.4
+   },
+   {
+    "browser": "firefox",
+    "moves": 60,
+    "pictures": 61,
+    "frameP50": 16,
+    "frameP95": 20,
+    "restToFull": 602
+   }
+  ],
+  "old-code": [
+   "Linux x64 Chromium, new checks against 3bdcffce2 (soft asserts, one fresh page each):",
+   "chromium sources FAIL [\"a result past u32 does not wrap\",\"the later orbital's error rejects ready\",\"an unprefixed index lists the alpha orbital only\"]",
+   "chromium reversed FAIL [\"reactant last, no product: 120\"]",
+   "chromium slowPlay FAIL [\"pictures land while playing with slow renders: 0\"]",
+   "chromium selection FAIL [\"the error stays shown after the older picture lands\"]",
+   "chromium rest FAIL [\"no turning cursor after reattaching\"]",
+   "serve.ts symlink examples/leak.json -> ../package.json: 3bdcffce2 200, new 404"
+  ]
  }
 }
