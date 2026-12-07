@@ -1,0 +1,38 @@
+{
+  "desktop_initial": {
+    "status": "converged",
+    "path_points": 15,
+    "retry": null,
+    "saddle_converged": true,
+    "irc_recorded": true,
+    "barrier_kcal_mol": 3.0409576033543666
+  },
+  "recorded_cli_failure": {
+    "status": {
+      "not_converged": {
+        "reason": "saddle refinement did not converge (recovery Hessian budget exhausted)"
+      }
+    },
+    "path_points": 15,
+    "retry": null,
+    "saddle_converged": false,
+    "irc_recorded": false,
+    "barrier_kcal_mol": null
+  },
+  "baseline_retry": {
+    "status": "converged",
+    "path_points": 20,
+    "retry": "New search with 20 path points",
+    "saddle_converged": true,
+    "irc_recorded": true,
+    "barrier_kcal_mol": 3.0396585337846496
+  },
+  "fixed_retry": {
+    "status": "converged",
+    "path_points": 21,
+    "retry": "New search with 21 path points",
+    "saddle_converged": true,
+    "irc_recorded": true,
+    "barrier_kcal_mol": 3.0419569661380983
+  }
+}
