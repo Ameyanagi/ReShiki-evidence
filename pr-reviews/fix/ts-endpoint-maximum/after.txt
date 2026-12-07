@@ -20,4 +20,4 @@ NEB 160: max force 0.0343 Eh/bohr, climbing image 2
 NEB 170: max force 0.0226 Eh/bohr, climbing image 2
 NEB 180: max force 0.0182 Eh/bohr, climbing image 2
 NEB 190: max force 0.0066 Eh/bohr, climbing image 2
-reshiki: error: No barrier along the path. The highest image is the reactant endpoint.
+reshiki: error: no barrier along the path: the climbing image is lower than the reactant endpoint
