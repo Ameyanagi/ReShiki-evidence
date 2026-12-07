@@ -1,0 +1,41 @@
+{
+ "ibo:0": {
+  "frames": 386,
+  "pairsCompared": 385,
+  "lowestAgreement": 0.998,
+  "at": 37,
+  "flips": [],
+  "framesWithoutLobes": 0,
+  "buildWaitS": 287
+ },
+ "ibo:1": {
+  "frames": 386,
+  "pairsCompared": 385,
+  "lowestAgreement": 0.851,
+  "at": 334,
+  "flips": [],
+  "framesWithoutLobes": 0,
+  "buildWaitS": 397
+ },
+ "ibo:2": {
+  "frames": 386,
+  "pairsCompared": 385,
+  "lowestAgreement": 0.7,
+  "at": 217,
+  "flips": [],
+  "framesWithoutLobes": 0,
+  "buildWaitS": 157
+ },
+ "HOMO-1": {
+  "frames": 386,
+  "pairsCompared": 385,
+  "lowestAgreement": 0.783,
+  "at": 334,
+  "flips": [],
+  "framesWithoutLobes": 0,
+  "buildWaitS": 367
+ }
+}
+[]
+
+[exited with code 0]
