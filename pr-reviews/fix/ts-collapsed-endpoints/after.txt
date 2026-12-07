@@ -1,0 +1,3 @@
+Building the product endpoint
+Preparing endpoints
+reshiki: error: Endpoint relaxation collapsed the reactant and product to the same geometry. Try --keep-endpoints or a different starting complex.
