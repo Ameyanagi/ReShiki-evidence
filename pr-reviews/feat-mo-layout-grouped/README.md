@@ -1,7 +1,7 @@
 # MO diagram layout, grouped-review
 
 The source is the [1-ethylcyclopentene teaching drawing](https://education.reshiki.com/data/species/4529525c308f/mo.rsk).
-Before uses `259475adeab9a1302605850acc32d12e9667cea9`. After uses `3a2558493dc09e37a1e1cac000a7fe9cfd33c5ea`. The app captures use the production app with the tiny-skia offscreen renderer, Fit in each window, and fresh application data on macOS arm64. The SVGs come from the app's SVG export path. The PNG copies of the SVGs use a 360 px comparison width at 2×.
+Before uses `78d5c3686`. After uses `e15a65bbae71914a886f51a6d27105f96228bfb7`. The app captures use the production app with the tiny-skia offscreen renderer, Fit in each window, and fresh application data on macOS arm64. The SVGs come from the app's SVG export path. The PNG copies of the SVGs use a 360 px comparison width at 2×.
 
 ## Warm drag
 
@@ -9,6 +9,18 @@ The native pointer-drag audit ran on macOS arm64 with tiny-skia and debug builds
 
 | Workload | Median before → after (ms) | p95 before → after (ms) | Warm MO layout builds before → after |
 | --- | ---: | ---: | ---: |
-| MO/Whole | 0.129 → 0.116 | 0.134 → 0.119 | 0 → 0 |
-| LinkedMO/Whole | 0.138 → 0.123 | 0.141 → 0.125 | 0 → 1 |
-| LinkedMO/SourceAtom | 1.524 → 1.459 | 1.543 → 1.490 | 0 → 0 |
+| MO/Whole | 0.204 → 0.153 | 0.227 → 0.155 | 0 → 0 |
+| LinkedMO/Whole | 0.206 → 0.185 | 0.210 → 0.196 | 0 → 0 |
+| LinkedMO/SourceAtom | 2.323 → 2.427 | 2.449 → 2.688 | 0 → 0 |
+
+The LinkedMO/Whole clear-space runs used the same starting separation in both styles. The linked diagram starts farther from the source artwork so the sweep stays clear of contact.
+
+## Crowded frontiers
+
+The synthetic diagram in `review/crowded-frontiers` exercises close occupied and virtual clusters alongside the HOMO and LUMO. Both frontier labels clear the neighboring bars.
+
+## Full-scene fallback in the earlier audit
+
+Earlier head, move 63: 456.984 ms, 1 layout builds, 1 full-scene draws.
+
+Revised head at the original plot position, move 63: 740.570 ms, 1 layout builds, 1 full-scene draws.
