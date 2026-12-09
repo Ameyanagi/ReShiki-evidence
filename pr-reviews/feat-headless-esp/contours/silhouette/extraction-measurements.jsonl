@@ -1,0 +1,8 @@
+{"path": "rim-probe/0/anisole.svg", "bytes": 317131, "spikes": 36, "maxAngle": 180.0, "subpaths": [[667.2, 503.8]]}
+{"path": "rim-probe/0/benzene.svg", "bytes": 239463, "spikes": 161, "maxAngle": 180.0, "subpaths": [[612.0, 606.8], [7.3, 6.4], [8.0, 1.4]]}
+{"path": "rim-probe/2/anisole.svg", "bytes": 313369, "spikes": 82, "maxAngle": 180.0, "subpaths": [[667.0, 504.2], [1.3, 1.1], [9.0, 3.1], [2.4, 1.5], [7.3, 1.5], [6.4, 5.5]]}
+{"path": "rim-probe/2/benzene.svg", "bytes": 247938, "spikes": 291, "maxAngle": 180.0, "subpaths": [[612.6, 607.6], [2.0, 2.1], [1.6, 0.3], [7.3, 6.4], [3.5, 0.9], [8.0, 1.2], [5.0, 5.0], [1.0, 1.0]]}
+{"path": "rim-probe/3/anisole.svg", "bytes": 308524, "spikes": 0, "maxAngle": 41.4, "subpaths": [[667.0, 504.2]]}
+{"path": "rim-probe/3/benzene.svg", "bytes": 223158, "spikes": 0, "maxAngle": 32.2, "subpaths": [[612.6, 607.6]]}
+{"path": "rim-probe/1/anisole.svg", "bytes": 311902, "spikes": 0, "maxAngle": 51.0, "subpaths": [[667.1, 504.2]]}
+{"path": "rim-probe/1/benzene.svg", "bytes": 222242, "spikes": 0, "maxAngle": 24.1, "subpaths": [[612.6, 607.8]]}

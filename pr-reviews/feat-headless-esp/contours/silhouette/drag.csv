@@ -1,0 +1,5 @@
+molecule,variant,warm_frames,first_median_ms,warm_median_ms,warm_p95_ms,warm_max_ms
+benzene,rim-0,900,0.9770,0.0148,0.0159,0.0398
+anisole,rim-0,900,1.2632,0.0168,0.0198,0.0418
+benzene,rim-1,900,0.9198,0.0147,0.0168,0.0457
+anisole,rim-1,900,1.2330,0.0167,0.0173,0.0261
