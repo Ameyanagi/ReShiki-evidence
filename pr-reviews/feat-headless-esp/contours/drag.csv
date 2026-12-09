@@ -1,0 +1,5 @@
+molecule,variant,warm_frames,first_median_ms,warm_median_ms,warm_p95_ms,warm_max_ms
+benzene,before,900,0.5884,0.0145,0.0154,0.0219
+anisole,before,900,0.6598,0.0165,0.0173,0.0246
+benzene,after,900,0.9418,0.0144,0.0155,0.0198
+anisole,after,900,1.2423,0.0164,0.0173,0.0247
