@@ -1,0 +1,5 @@
+molecule,variant,samples,stationary_median_ms
+benzene,before,3,54.644
+anisole,before,3,45.877
+benzene,after,3,56.385
+anisole,after,3,46.554
